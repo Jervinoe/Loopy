@@ -1,2 +1,36 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>Loopy</title></head><body>Preparing Loopy bouquet website…</body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Little Loopy Bouquet 💗</title>
+<style>
+:root{--pink:#f8b7d0;--deep:#d85d91;--cream:#fff8fb}
+*{box-sizing:border-box} html,body{margin:0;min-height:100%;font-family:Georgia,'Times New Roman',serif}
+body{min-height:100vh;overflow:hidden;display:grid;place-items:center;color:#a84472;background:radial-gradient(circle at 50% 38%,#fff8fc 0,#ffe6f0 42%,#f6bfd5 100%)}
+body:before{content:"";position:fixed;inset:-30px;background-image:radial-gradient(#fff 1.5px,transparent 2px),radial-gradient(#f29bbb 1px,transparent 2px);background-size:45px 45px,72px 72px;background-position:0 0,20px 30px;opacity:.38;filter:blur(1px);pointer-events:none}
+.scene{position:relative;width:min(94vw,760px);height:min(94vh,850px);display:grid;place-items:center;isolation:isolate}
+.glow{position:absolute;width:70%;height:65%;border-radius:50%;background:#fff5fa;filter:blur(55px);opacity:.8;z-index:-1}
+.bouquet{width:min(75vw,570px);max-height:78vh;object-fit:contain;filter:drop-shadow(0 22px 22px #bd6c8a55);animation:bouquetSway 5.5s ease-in-out infinite;z-index:2}
+.floaty{position:absolute;width:clamp(82px,16vw,145px);height:auto;object-fit:contain;filter:drop-shadow(0 9px 10px #a94c7650);z-index:4;pointer-events:none;animation:float 5s ease-in-out infinite}
+.f1{left:2%;top:13%;animation-delay:-.6s}.f2{right:1%;top:9%;animation-delay:-2.2s}.f3{left:0;top:48%;animation-delay:-3.3s}.f4{right:0;top:48%;animation-delay:-1.4s}.f5{left:12%;bottom:4%;animation-delay:-2.8s}.f6{right:12%;bottom:3%;animation-delay:-.9s}.f7{left:24%;top:0;width:clamp(70px,12vw,110px);animation-delay:-1.7s}.f8{right:24%;top:1%;width:clamp(70px,12vw,110px);animation-delay:-3.8s}.f9{left:43%;bottom:0;width:clamp(76px,13vw,118px);animation-delay:-2.5s}
+.heart{position:absolute;color:#f078a8;font-family:Arial,sans-serif;font-size:clamp(20px,4vw,36px);z-index:5;animation:heartFloat 4s ease-in-out infinite;filter:drop-shadow(0 4px 5px #d56a9555)}
+.h1{left:12%;top:32%;animation-delay:-1s}.h2{right:13%;top:30%;animation-delay:-2s}.h3{left:20%;bottom:20%;animation-delay:-2.7s}.h4{right:20%;bottom:22%;animation-delay:-.4s}
+.note{position:fixed;bottom:16px;left:0;right:0;text-align:center;font-size:clamp(13px,2.5vw,17px);letter-spacing:.06em;color:#b65b83;text-shadow:0 1px #fff;z-index:10}
+@keyframes float{0%,100%{transform:translate3d(0,0,0) rotate(-5deg)}25%{transform:translate3d(10px,-19px,0) rotate(3deg)}50%{transform:translate3d(-5px,-31px,0) rotate(7deg)}75%{transform:translate3d(-13px,-12px,0) rotate(-2deg)}}
+@keyframes bouquetSway{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-10px) rotate(1.2deg)}}
+@keyframes heartFloat{0%,100%{transform:translateY(0) scale(1);opacity:.75}50%{transform:translateY(-22px) scale(1.15);opacity:1}}
+@media(max-width:520px){.bouquet{width:82vw}.floaty{width:clamp(65px,18vw,95px)}.f7,.f8{width:65px}.f9{width:72px}.scene{height:86vh}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
+</style></head>
+<body>
+<main class="scene" aria-label="A floating Loopy flower bouquet">
+ <div class="glow"></div>
+ <img class="bouquet" src="assets/bouquet.png" alt="Pink Loopy flower bouquet">
+ <img class="floaty f1" src="assets/loopy1.png" alt=""><img class="floaty f2" src="assets/loopy2.png" alt="">
+ <img class="floaty f3" src="assets/loopy3.png" alt=""><img class="floaty f4" src="assets/loopy4.png" alt="">
+ <img class="floaty f5" src="assets/loopy5.png" alt=""><img class="floaty f6" src="assets/loopy6.png" alt="">
+ <img class="floaty f7" src="assets/loopy7.png" alt=""><img class="floaty f8" src="assets/loopy8.png" alt=""><img class="floaty f9" src="assets/loopy9.png" alt="">
+ <span class="heart h1">♥</span><span class="heart h2">♡</span><span class="heart h3">♥</span><span class="heart h4">♡</span>
+</main>
+<div class="note">a little bouquet, just for you ♡</div>
+</body></html>
